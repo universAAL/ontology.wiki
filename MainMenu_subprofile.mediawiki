@@ -1,0 +1,13 @@
+This ontology describes Main menu used in UI Fw when loading it automatically (instead of reading it from local file).
+It is realized as a Subprofile (extending user profile).
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/org.universAAL.ontology.profile.ui.mainmenu.png]]
+
+== Elements ==
+; MenuProfile
+: Extension point for Subprofile
+; MenuEntry
+: Describes entry in the main menu (tipically name of the application)
+; MenuProfileOntology
+: Main class of the ontology

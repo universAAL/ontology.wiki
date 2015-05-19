@@ -1,0 +1,48 @@
+This ontology describes User Interaction preferences. As Subprofile it extends the user profile with the data about different aspects related to interaction preferences.
+It is served by a Dialog Manager that provides user with access to directly edit his/hers prefeferences.
+It is easily extendible.
+Ontology was inspired by ETSI ES 746 standard (Personalization and user profile management - User Profile Preferences and Information), ISO IEC 24751-2 (Information technology ? Individualized
+adaptability and accessibility in e-learning, education and training ??Access for all? personal needs and preferences for digital delivery)
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/InteractionPreferences.png]]
+
+== Elements ==
+; UIPreferencesSubProfile
+: Ontological representation of the UI preferences
+; AccessMode
+: Contains info on user preferred access when interacting with a system (e.g. olfactory, visual, auditory, textual, tactile)
+; AlertPreferences
+: Preferences related to alert messages, options in AlertType
+; AlertType
+: Options for alert message delivery (only visual, only audio, both visual and audio)
+; AuditoryPreferences
+: Preferences related to audio media delivery
+; ColorType
+: Some colors used in visual rendering
+; ContentDensityType
+: Density of the information upon delivered (detailed, overview)
+; GeneralInteractionPreferences
+: Preferencess related to general interaction
+; GenericFontFamily
+: Font options
+; Intensity
+: Intensity levels
+; MainMenuConfigurationType
+: Configuration related to user main menu
+; PendingDialogsBuilderType
+: Builder type options for pending dialogs (Dialog Manager option)
+; PendingMessageBuilderType
+: Builder type options for pending messages (Dialog Manager option)
+; Size
+: Size levels
+; Status
+: Status (on, off)
+; SystemMenuPreferences
+: Preferences related to system menu
+; VisualPreferences
+: Visual preferences container
+; WindowLayoutType
+: Options for window layout (for graphical UI Handler)
+; VoiceGender
+: Gender for a voice for voice UI Handler

@@ -1,0 +1,8 @@
+The helper ontology for Agenda and Reminders AAL Service meant to be used for filtering of Agenda Events defined in agenda.ont
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/agendaEventSelection_ont.png]]
+
+== Elements ==

@@ -1,0 +1,34 @@
+The ontology defining the most general concepts dealing with light sources and their control.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/Lighting_ontology.jpg|900px]]
+
+== Elements ==
+; LightSource
+: Ontological representation of a light source.
+; LightType
+: Ontological representation of a the light type concept, to be extended by different enumerations of types.
+; NaturalLight
+: Ontological enumeration of possible natural light types.
+; ElectricLight
+: Ontological enumeration of possible electric light types.
+; FlamingLight
+: Ontological enumeration of possible flaming light types.
+; BlinkableLightSource
+: Ontological representation of a blinkable light source.
+; BeamingSource
+: Ontological representation of a beaming light source.
+; BlinkableBeamingSource
+: Ontological representation of a blinkable and beaming light source.
+; Lighting (S)
+: Ontological service that handles light sources.
+; BlinkableLighting (S)
+: Ontological service that handles blinkable light sources.
+; Beaming (S)
+: Ontological service that handles beaming light sources.
+; BlinkableBeaming (S)
+: Ontological service that handles blinkable and beaming light sources.
+; Blinkable
+: Ontological representation of a "blinkable" concept to be used for multiple inheritance.

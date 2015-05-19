@@ -1,0 +1,102 @@
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/MessageOntology_v1.png | thumb |980 px | Motivational message ontology]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== Elements ==
+;Motivational message: 
+A motivational message is a message that has five parameters, so as to classify it:
+* Motivational status: indicates the motivational status of the assisted person (precontemplation, contemplation, action and maintenance).
+* Context: informs about the type of motivational message (educational, reminder, reward or personalized feedback).
+* Depth: indicates the level of the message (zero if it is the first one of a serie).
+* AssociatedTreatment
+* Type of message: questionnaire or plain text message.
+
+; Message
+A message is an element that has a sender, a receiver and a content. Also, there is a parameter that indicates if the message has been read or not.
+
+; Motivational Plain text
+This kind of message is only a text.
+
+; Motivational Questionnaire
+This message is a motivational message that has a questionnaire.

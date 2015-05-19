@@ -1,0 +1,10 @@
+The ontology defining the languages
+
+== Observations ==
+based on ISO 639 codes (http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and contains language representation for 182 languages
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/org.universAAL.ontology.language.png]]
+
+== Elements ==
+; Language
+: Ontological representation of a language. Contains PROP_ENGLISH_LABEL, PROP_ISO639CODE, PROP_NATIVE_LABEL.

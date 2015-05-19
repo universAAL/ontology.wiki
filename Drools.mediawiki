@@ -1,0 +1,18 @@
+Drools service controls Facts, Rules and Consequences.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/Dibujo1.jpg]]
+
+== Elements ==
+; Rule
+: Ontological representation of a rule.
+; Fact
+: Ontological representation of a Fact.
+; Fact Property
+: Property of a Fact containing a key-value.
+; Consequence
+: Ontological representation of a Consequence.
+; Consequence Property
+: Property of a Consequence containing a key-value.

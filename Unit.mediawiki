@@ -1,0 +1,15 @@
+== Observations ==
+A Service ontology concept (UnitService) is in place for implementations to provide unit conversion services. It has a "controls" property on the Unit concept.
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.unit.png]]
+
+== Elements ==
+; Unit
+: Ontological representation of a unit of measurement. Units from a certain <tt>UnitSystem</tt> have a name (e.g., ''meter''), are used for measuring a certain dimension (e.g., ''LENGTH''), and a certain symbol might be used to refer to them (e.g., ''m''). Non-basic units can be calculated based on basic units using a formula &rArr; basic units will have no calculation formula.
+; UnitSystem
+: The class representing a unit system. According to [http://en.wikipedia.org/wiki/Units_of_measurement Wikipedia], "''The most widely used system of units is the International System of Units, or SI.''" A <tt>UnitSystem</tt> consists of several <tt>systemUnits</tt>, which are instances of <tt>Unit</tt>.
+; Dimension
+: An open enumeration of all dimensions for which there is a measurement unit in some <tt>UnitSystem</tt>.
+; UnitPrefix
+: e.g., kilo (factor 1000, symbol k), hecto (factor 100, symbol h), deka (factor 10, symbol da), deci (factor 0.1, symbol d), centi (factor 0.01, symbol c), milli (factor 0.001, symbol m), ...

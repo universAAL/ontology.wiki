@@ -1,0 +1,27 @@
+Ontology for User Impairment model.
+
+== Observations ==
+
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.impairment.png]]
+
+== Elements ==
+;Astigmatism    
+:Ontological representation of astigmatism impairment.
+;ColorBlindness     
+:Ontological representation of the color blindness impairment.
+;FarSightedness     
+:Ontological representation of far-sightedness impairment.
+;HearingImpairment  
+:Ontological representation of a hearing impairment.
+;LightSensitivity   
+:Ontological representation of light sensitivity impairment.
+;NearSightedness    
+:Ontological representation of near-sightedness impairment.
+;PhysicalImpairment     
+:Ontological representation of any physical impairment.
+;SightImpairment    
+:Ontological representation of any slight impairment.
+;SpeakingImpairment     
+:Ontological representation of a speaking impairment.

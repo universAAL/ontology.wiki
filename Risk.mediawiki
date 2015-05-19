@@ -1,0 +1,12 @@
+The ontology defining weareable devices related to detection of physical risk for the user wearing them.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.risk.jpg]]
+
+== Elements ==
+; FallDetector
+: Ontological representation of a wearable fall detector.
+; PanicButton
+: Ontological representation of a panic button device.

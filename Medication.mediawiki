@@ -1,0 +1,12 @@
+The upper ontology defining the most general concepts from the medication realm.
+== Observations ==
+Here are some concepts related to medication but there is no medicine or health ontology.
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.medication.jpg]]
+
+== Elements ==
+; DrugPackage
+: Ontological representation of a medicine package box.
+; PillDispenser
+: Ontological representation of a pill dispenser device.

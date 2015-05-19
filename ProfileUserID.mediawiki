@@ -1,0 +1,11 @@
+Ontology for User ID SubProfile.
+
+== Observations ==
+
+
+== Diagram ==
+see [http://depot.universaal.org/hudson/job/ontologies/site/ont.profile.userid/apidocs/index.html].
+
+== Elements ==
+;UserIDProfile  :Ontological representation of the User ID profile of a person. It is a SubProfile from [[Profile]]
+It contains USERNAME and PASSWORD properties.

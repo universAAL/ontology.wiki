@@ -1,0 +1,14 @@
+The ontology defining the most <a class="inlineAdmedialink" href="#">general</a> concepts dealing with measurements.
+
+== Observations ==
+TODO: add more types of MeasurementError.
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/Measurement_ontology.png|750px]]
+
+== Elements ==
+; Measurement
+: it has the value of the measurement, given in a certain unit, probably with some unit prefix. Each measurement can have an associated error.
+
+; MeasurementError
+: a description of the fidelity of the measurement. This description can take several forms, being the usual the square root of the difference between the measurement and the real value squared.

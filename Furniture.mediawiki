@@ -1,0 +1,12 @@
+An ontology for describing furnitures in a home envinment.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.furniture.jpg]]
+
+== Elements ==
+; Furniture
+: Ontological representation of any furniture.
+; FurnituretType
+: Ontological enumeration of possible furniture types.

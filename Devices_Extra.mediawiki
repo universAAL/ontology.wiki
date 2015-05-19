@@ -1,0 +1,21 @@
+Ontology for Additional Device Concepts.
+
+== Observations ==
+Some device ontologies lack the ‘Service’ class needed on the service bus, but they can be used fro the DeviceService in phWorld.
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.device.extra.jpg]]
+
+== Elements ==
+; CarpetSensor
+: Ontological representation of a pressure sensor embedded on a carpet.
+; ContactSensor
+: Ontological representation of a contact sensor (that detects when its 2 sensing ends are in contact).
+; Oven
+: Ontological representation of an oven appliance.
+; PresenceDetector
+: Ontological representation of a presence detector, whatever its technology may be.
+; SirenActuator
+: Ontological representation of a siren that can be sounded.
+; Strap
+: Ontological representation of any device that can be attached to a person by a strap.

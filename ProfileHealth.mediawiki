@@ -1,0 +1,12 @@
+Ontology for Health User sub Profile.
+
+== Observations ==
+
+
+== Diagram ==
+see [http://depot.universaal.org/hudson/job/ontologies/org.universAAL.ontology$ont.profile.health/javadoc/org/universAAL/ontology/profile/health/package-summary.html].
+
+== Elements ==
+;HealthProfile  :Ontological representation of the health profile of a person. HealthProfile is a Subprofile from [[Profile]]
+;Illness    :Ontological representation of any illness.
+;Medicine   :Ontological representation of a medicine.

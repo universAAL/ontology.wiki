@@ -1,0 +1,16 @@
+The upper ontology defining a first set of concepts from the power socket domain.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.powersocket.jpg]]
+
+== Elements ==
+; dimmableSocket
+: Ontological representation of a dimmable power socket (do not mistake with a dimmer actuator).
+; Powersocket
+: Ontological representation of a power socket.
+; PowerSocketController (S)
+: Ontological service that controls power sockets.
+; switchableSocket
+: Ontological representation of a switchable (on/off) power socket (do not mistake with On Off Actuator).

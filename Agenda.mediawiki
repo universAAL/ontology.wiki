@@ -1,0 +1,8 @@
+The ontology defining Agenda and Reminders concepts.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/agenda_ont.jpg]]
+
+== Elements ==

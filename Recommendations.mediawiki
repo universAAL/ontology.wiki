@@ -1,0 +1,42 @@
+The upper ontology defining recommendations to be used as an additional input by UI Handlers when rendering abstract user interfaces coming from the applications (UI Callers).
+
+
+== Diagram ==
+
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/org.universAAL.ontology.recommendations.png]]
+
+Take into account that in the implementation:
+
+== Elements ==
+;Alignment
+:Ontological representation of Alignment in the recommendations ontology.
+;CSSRecommendation
+:CSS Recommendation is the scripting recommendation in CSS.
+;GridLayout
+:Ontological representation of GridLayout in the recommendations ontology.
+;HorizontalAlignment
+:Ontological representation of HorizontalAlignment in the recommendations ontology.
+;HorizontalLayout
+:Ontological representation of HorizontalLayout in the recommendations ontology.
+;Layout
+:Ontological representation of Layout in the recommendations ontology.
+;MaximumSize
+:Used to tell Handlers an element is not supposed to exeed certain dimensions.
+;MinimumSize
+:Used to tell Handlers an element is supposed to be bigger than certain dimensions.
+;PreferredSize
+:Used to tell UIHandlers the optimal size an element should have.
+;RecommendationsOntology
+:This class provides the main representation of the recommendations ontology for the universAAL platform.
+;ScriptedRecommendation
+:Ontological representation of WebRecommendation in the recommendations ontology.
+;Size
+:Ontological representation of Size in the recommendations ontology.
+;SizeUnit
+:Enumerations of possible expressions of Size.
+;VerticalAlignment
+:Ontological representation of VerticalAlignment in the recommendations ontology.
+;VerticalLayout
+:Ontological representation of VerticalLayout in the recommendations ontology.
+;VisualRecommendation
+:Ontological representation of VisualRecommendation in the recommendations ontology;.

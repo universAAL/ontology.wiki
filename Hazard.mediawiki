@@ -1,0 +1,12 @@
+The ontology defining concepts for all kinds of environment hazard detectors (gas, fire...).
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.hazard.jpg]]
+
+== Elements ==
+; FireDetector
+: Ontological representation of a fire (smoke) detector.
+; GasDetector
+: Ontological representation of a gas leak (or other dangerous gases) detector.

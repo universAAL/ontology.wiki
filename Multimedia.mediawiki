@@ -1,0 +1,12 @@
+Ontology for multimedia devices, displays and equipment.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.multimedia.jpg]]
+
+== Elements ==
+; Stereoset
+: Ontological representation of a stereoset device.
+; TV
+: Ontological representation of a TV appliance.

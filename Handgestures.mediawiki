@@ -1,0 +1,28 @@
+This ontology describes handgestures.
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/Handgestures.png]]
+
+== Elements ==
+; HandGestures
+: Ontological representation of the handgesture, contains user that made the gesture, timestamp and gesture type.
+; HandGestureType
+: Ontological representation of the handgesture type.
+Contains following gestures:
+# Right_Hand_Swipe_Right 
+# Right_Hand_Swipe_Left 
+# Left_Hand_Swipe_Right 
+# Left_Hand_Swipe_Left 
+# Two_Hands_Zoom_In 
+# Two_Hands_Zoom_Out 
+# Right_Hand_Wave 
+# Left_Hand_Wave 
+# Right_Hand_Pull_Down 
+# Right_Hand_Push_Up 
+# Left_Hand_Pull_Down 
+# Left_Hand_Push_Up 
+# Both_Hands_Pull_Down 
+# Both_Hands_Push_Up 
+
+; HandGestureService
+: Is the service concept of this ontology.

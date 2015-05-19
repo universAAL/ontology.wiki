@@ -1,0 +1,42 @@
+The upper ontology defining the most general concepts from the audio and video world.
+
+== Observations ==
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.av.jpg]]
+
+== Elements ==
+; LoudSpeaker
+: Ontological representation of a loudspeaker device.
+; Microphone
+: Ontological representation of a microphone.
+; VideoCamera
+: Ontological representation of a video camera.
+; CameraService (S)
+: Ontological service that controls a video camera.
+; LoudSpeakerService (S)
+: Ontological service that handles loudspeakers.
+; MicrophoneService (S)
+: Ontological service that handles microphones.
+; AudioCompression
+: Ontological enumeration of different audio compression algorithms.
+; AudioFile
+: Ontological representation of an audio software file.
+; AudioFormat
+: Ontological representation describing an audio format.
+; AudioStream
+: Ontological representation of a software audio stream.
+; Compression 
+: Ontological representation of a software compression algorithm.
+; EndPoint
+: Ontological representation of a software endpoint in a transmission of TCP/IP data.
+; Format
+: This class should be the representation of a media format and is used for streaming processes.
+; Stream
+: Ontological representation of a software data stream.
+; VideoCompression
+: Ontological enumeration of different video compression algorithms.
+; VideoFormat
+: Ontological representation describing a video format
+; VideoStream
+: Ontological representation of a software video stream.

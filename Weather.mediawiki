@@ -1,0 +1,17 @@
+The ontology defining the most general concepts dealing with weather.
+
+== Observations ==
+The weather ontologies are very incomplete
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.weather.jpg]]
+
+== Elements ==
+; HeaterActuator
+: Ontological representation of an actuator that controls the heater system.
+; RelHumiditySensor
+: Ontological representation of a relative humidity sensor device.
+; Temperature
+: Ontological representation of the concept of tempreature.
+; TempSensor
+: Ontological representation of a temperature sensor device.

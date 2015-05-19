@@ -1,0 +1,14 @@
+The ontology defining a few medical device sensors for personal use
+
+== Observations ==
+All current devices listed here are Sensor Devices from '''ont.device''' and measured values are Health Measurements from '''ont.health.measurement''' (Blood Oxygen Measurement was added there despite it is currently now shown in the wiki). This ontology will also include Weighing Scale, but it is currently disabled.
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/PersHealthDevOnt.png]]
+
+== Elements ==
+; BloodOxygenSatSensor
+: Device sensor that measures Blood Oxygen Saturation
+; BloodPressureSensor 
+: Device sensor that measures Blood Pressure
+; HeartRateSensor
+: Device sensor that measures Heart Rate

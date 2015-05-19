@@ -1,0 +1,18 @@
+This ontology describes the Activity Hub model (ISO 11073-10471).
+
+== Diagram ==
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/activityhub.jpg]]
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/activityhubsensor.jpg]]
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/activityhubsensorevent.jpg]]
+
+== Elements ==
+; ActivityHub
+: Is the service concept of this ontology.
+; ActivityHubSensor
+: Extends the Sensor concept in org.universAAL.ontology.phThing and is the parent concept of all Activity Hub sensors (abstract class).
+; XYSensor
+: Usable sensor concept. PROP_MEASURED_VALUE is an object property to XYSensorEvent concept
+; ActivityHubSensorEvent
+: Abstract concept for Activity Hub sensor events (abstract class).
+; XYSensorEvent
+: Concrete concept of Events for a specific Activity Hub (ontological enumeration).
