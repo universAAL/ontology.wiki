@@ -64,7 +64,7 @@ Further details on content and diagrams of each artifact are in the following de
 
 [[Disease|'''ont.health.disease''']]: Diseases and illnesses
 
-[[Healht_Measurement|'''ont.health.measurement''']]: Health-specific measurements
+[[Healht Measurement|'''ont.health.measurement''']]: Health-specific measurements
 
 [[Impairment|'''ont.impaiment''']]: Model of user impairments 
 
