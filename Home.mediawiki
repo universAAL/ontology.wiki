@@ -1,4 +1,4 @@
-<p align="right">[{{fullurl:{{FULLPAGENAMEE}}|action=pdfbook}} Download ontology wiki pages as a PDF book]</p> 
+ 
 
 All ontology artifacts follow the same development agenda and structure, which is outlined in this page in a general way. If there is any specificity it will be noted.
 
