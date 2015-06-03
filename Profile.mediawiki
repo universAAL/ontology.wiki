@@ -6,7 +6,7 @@ There is a previous implementation of the profiling ontology that came directly 
 == Diagram ==
 After designing an initial proposal for profiling ontology in WP3, this was discussed with WP2 and repurposed to match the capabilities of the new Data Representation. Then it was discussed again from WP3. As a result, the ontology design resulted in the following diagram:
 
-[[https://raw.githubusercontent.com/wiki/universAAL/ontology/New Profile Structure.png]]
+[[https://raw.githubusercontent.com/wiki/universAAL/ontology/New_Profile_Structure.png]]
 
 Take into account that in the implementation:
 
