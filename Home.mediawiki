@@ -28,11 +28,11 @@ Pluggable ontology artefacts to support context-awareness and personalization.
 == List of ontologies ==
 Further details on content and diagrams of each artifact are in the following dedicated pages.
 
-[ActivityHub '''ont.activityhub''']: ISO 11073-10471 Activity Hub
+[[ActivityHub|'''ont.activityhub''' sdbfg dfsa ''sdf'' '''asdfsdf''' asdf''asdf''asdf]]: ISO ''11073-10471'' '''Activity''' Hub
 
 [[Audio and Video|'''ont.av''']]: Audio & Video
 
-[[Dependability |  '''ont.dependability''']]: Dependability
+[[Dependability| '''ont.dependability''']]: Dependability
 <!--
 <strike>[[Devices Extra|'''ont.device.extra''']]</strike>: ''DEPRECATED'' Contains extra miscelaneous legacy devices for now
 -->
