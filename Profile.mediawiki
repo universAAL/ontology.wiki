@@ -1,7 +1,7 @@
-The upper ontology defining the concepts representing the users of the system, the physical components of it, and their characteristics as profiles.
+The profiling ontology covers the concepts needed originally by the User Model building block, but adds a twist to its final purpose. Not only it models users and their characteristics, but also any other basic concept which characteristics are of interest to the universAAL platform: The AAL Services and the AAL Space themselves. This way the ontology is dedicated to model profiles of entities that can be further described through these profiles and further sub-profiles.
 
 == Observations ==
-There is a previous implementation of the profiling ontology that came directly from PERSONA. Its details are found in the context EG wiki page, [http://forge.universaal.org/wiki/uaal_context:Profiling_Ontology here]. For details on the design and decisions for the new version of the profiling ontology for uAAL please refer to the related section about [http://forge.universaal.org/wiki/uaal_context:Context_Modeling_Building_Block#Upper_Ontology:_The_user_Ontology Context Modeling] also in the context EG.
+Profile information can be handled in the system by using the [https://github.com/universAAL/context/wiki/Profiling-Server Profiling] and [https://github.com/universAAL/context/wiki/AAL-Space-Server AAL Space] Servers, which make extensive use of this ontology.
 
 == Diagram ==
 After designing an initial proposal for profiling ontology in WP3, this was discussed with WP2 and repurposed to match the capabilities of the new Data Representation. Then it was discussed again from WP3. As a result, the ontology design resulted in the following diagram:
