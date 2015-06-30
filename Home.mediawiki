@@ -89,7 +89,15 @@ Further details on content and diagrams of each artifact are in the following de
 
 [http://forge.universaal.org/wiki/new_services:Nutritional_Advisor_universAAL_service#Ontologies '''nutritional.ont''']: Nutritional Advisor AAL Ontology
 -->
+'''[[Context History|ont.che]]''': Ontology for handling services of the Context History Entrepot
+
+'''[[ASOR|ont.asor]]''': Ontology for handling services of and configuring the Service Orchestrator
+
+'''[[Situation Reasoner|ont.situation.reasoner]]''': Generic reasoning engine
+
 '''[[Drools|ont.drools]]''': Long Term Behavioral Analizer Drools-based reasoning engine
+
+'''[[Continua Health|ont.continuahealthmanager]]''': Continua Health Manager representation for the Continua Integration
 
 '''[[Agenda|ont.agenda]]''': Agenda Ontology
 
