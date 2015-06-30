@@ -1,3 +1,5 @@
+This ontology represents the different units of measurement in universAAL, such as units or dimensions. Since this is a common concept that can be used by any other extending ontology, it is considered part of the Upper Ontology.
+
 == Observations ==
 A Service ontology concept (UnitService) is in place for implementations to provide unit conversion services. It has a "controls" property on the Unit concept.
 
