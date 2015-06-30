@@ -48,11 +48,11 @@ If the above guidelines have been followed, the activator and factory are in the
 
 <code>
 
-  <Bundle-Name>         ${project.name}                               </Bundle-Name>
-  <Bundle-Description>  ${project.description}                        </Bundle-Description>
-  <Bundle-SymbolicName> ${project.artifactId}                         </Bundle-SymbolicName>
-  <Export-Package>      org.universAAL.ontology.<ontologyname>        </Export-Package>
-  <Private-Package>     org.universAAL.ontology;-split-package:=first </Private-Package>
+  <Bundle-Name> ${project.name} </Bundle-Name>
+  <Bundle-Description> ${project.description} </Bundle-Description>
+  <Bundle-SymbolicName> ${project.artifactId} </Bundle-SymbolicName>
+  <Export-Package> org.universAAL.ontology.<ontologyname> </Export-Package>
+  <Private-Package> org.universAAL.ontology;-split-package:=first </Private-Package>
 
 </code>
 
