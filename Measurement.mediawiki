@@ -1,4 +1,4 @@
-The ontology defining the most <a class="inlineAdmedialink" href="#">general</a> concepts dealing with measurements.
+This ontology represents the different measurement capabilities in universAAL, such as measurement, signal or measurement error. Since this is a common concept that can be used by any other extending ontology, it is considered part of the Upper Ontology.
 
 == Observations ==
 TODO: add more types of MeasurementError.
