@@ -28,60 +28,60 @@ Pluggable ontology artefacts to support context-awareness and personalization.
 == List of ontologies ==
 Further details on content and diagrams of each artifact are in the following dedicated pages.
 
-'''[[ActivityHub|'''ont.activityhub''']]''': ISO 11073-10471 Activity Hub
+'''[[ActivityHub|ont.activityhub]]''': ISO 11073-10471 Activity Hub
 
-[[Audio and Video|'''ont.av''']]: Audio & Video
+'''[[Audio and Video|ont.av]]''': Audio & Video
 
-[[Dependability| '''ont.dependability''']]: Dependability
+'''[[Dependability|ont.dependability]]''': Dependability
 <!--
-<strike>[[Devices Extra|'''ont.device.extra''']]</strike>: ''DEPRECATED'' Contains extra miscelaneous legacy devices for now
+<strike>[[Devices Extra|ont.device.extra]]</strike>: ''DEPRECATED'' Contains extra miscelaneous legacy devices for now
 -->
 
-[[Devices|'''ont.device''']]: Unified devices ontology: Typical home automation, AmI and AAL devices
+'''[[Devices|ont.device]]''': Unified devices ontology: Typical home automation, AmI and AAL devices
 
-[[Gesture|'''ont.gesture.pointing''']]: Gestures and pointing recognition
+'''[[Gesture|ont.gesture.pointing]]''': Gestures and pointing recognition
 
-[[Furniture|'''ont.furniture''']]: Furniture
+'''[[Furniture|ont.furniture]]''': Furniture
 
-[[Handgestures|'''ont.handgestures''']]: Hand gestures ontology (contains all gestures also used in http://kinectgesture.codeplex.com/)
+'''[[Handgestures|ont.handgestures]]''': Hand gestures ontology (contains all gestures also used in http://kinectgesture.codeplex.com/)
 
-[[Disease|'''ont.health.disease''']]: Diseases and illnesses
+'''[[Disease|ont.health.disease]]''': Diseases and illnesses
 
-[[Healht Measurement|'''ont.health.measurement''']]: Health-specific measurements
+'''[[Healht Measurement|ont.health.measurement]]''': Health-specific measurements
 
-[[Impairment|'''ont.impaiment''']]: Model of user impairments 
+'''[[Impairment|ont.impaiment]]''': Model of user impairments 
 
-[[Languages|'''ont.languages''']]: Languages (based on [http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes ISO 639 codes], contains representation for 182 languages.
+'''[[Languages|ont.languages]]''': Languages (based on [http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes ISO 639 codes], contains representation for 182 languages.
 
-[[Lighting|'''ont.lighting''']]: Lighting
+'''[[Lighting|ont.lighting]]''': Lighting
 
-[[Measurement|'''ont.measurement''']]: Measurement concepts
+'''[[Measurement|ont.measurement]]''': Measurement concepts
 
-[[Medication|'''ont.medication''']]: Medication
+'''[[Medication|ont.medication]]''': Medication
 
-[[Multimedia|'''ont.multimedia''']]: Multimedia appliances
+'''[[Multimedia|ont.multimedia]]''': Multimedia appliances
 
-[[PersonalHealthDevices|'''ont.personalhealthdevices''']]: Some health-related sensors for personal use.
+'''[[PersonalHealthDevices|ont.personalhealthdevices]]''': Some health-related sensors for personal use.
 
-[[Physical World|'''ont.phWorld''']]: Basic concepts of the physical world
+'''[[Physical World|ont.phWorld]]''': Basic concepts of the physical world
 
-[[Profile|'''ont.profile''']]: All Profiles: Users, AAL Services, AAL Spaces...
+'''[[Profile|ont.profile]]''': All Profiles: Users, AAL Services, AAL Spaces...
 
-[[MainMenu subprofile|'''ont.profile.ui.mainmenu''']]: UI Main menu subprofile
+'''[[MainMenu subprofile|ont.profile.ui.mainmenu]]''': UI Main menu subprofile
 
-[[UI Preferences subprofile|'''ont.profile.ui.preferences''']]: UI Preferences subprofile
+'''[[UI Preferences subprofile|ont.profile.ui.preferences]]''': UI Preferences subprofile
 
-[[ProfileHealth|'''ont.profile.health''']]: User's Health subprofile, and concepts like illness
+'''[[ProfileHealth|ont.profile.health]]''': User's Health subprofile, and concepts like illness
 
-[[Recommendations|'''ont.recommendations''']]: Recommendations ontology for providing more input to UI Handlers in the rendering process
+'''[[Recommendations|ont.recommendations]]''': Recommendations ontology for providing more input to UI Handlers in the rendering process
 
-[[Security|'''ont.security''']]: Authentication and authorization login security
+'''[[Security|ont.security]]''': Authentication and authorization login security
 
-[[Sysinfo|'''ont.sysinfo''']]: System information events
+'''[[Sysinfo|ont.sysinfo]]''': System information events
 
-[[Unit|'''ont.unit''']]: Units of measurement and prefixes
+'''[[Unit|ont.unit]]''': Units of measurement and prefixes
 
-<strike>[[X73|'''ont.X73''']]</strike>: ISO 11073-10415 Weighing Scale and 10407 Blood Pressure Devices. ''WILL BE DEPRECATED. Currently necessary for x73 hardware''
+<strike>'''[[X73|ont.X73]]'''</strike>: ISO 11073-10415 Weighing Scale and 10407 Blood Pressure Devices. ''WILL BE DEPRECATED. Currently necessary for x73 hardware''
 
 ===Ontologies for specific managers and applications===
 <!--
@@ -89,12 +89,12 @@ Further details on content and diagrams of each artifact are in the following de
 
 [http://forge.universaal.org/wiki/new_services:Nutritional_Advisor_universAAL_service#Ontologies '''nutritional.ont''']: Nutritional Advisor AAL Ontology
 -->
-[[Drools |'''ont.drools''']]: Long Term Behavioral Analizer Drools-based reasoning engine
+'''[[Drools|ont.drools]]''': Long Term Behavioral Analizer Drools-based reasoning engine
 
-[[Agenda |'''ont.agenda''']]: Agenda Ontology
+'''[[Agenda|ont.agenda]]''': Agenda Ontology
 
-[[EventSelection |'''ont.eventSelection''']]: Ontology for searching Agenda Service calendars
+'''[[EventSelection|ont.eventSelection]]''': Ontology for searching Agenda Service calendars
 
-[[Questionnaire |'''ont.questionnaire''']]: Questionnaire Ontology
+'''[[Questionnaire|ont.questionnaire]]''': Questionnaire Ontology
 
-[[MotivationalMessage |'''ont.motivationalmessage''']]: Motivational Message Ontology
+'''[[MotivationalMessage|ont.motivationalmessage]]''': Motivational Message Ontology
