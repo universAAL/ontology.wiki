@@ -1,4 +1,4 @@
-Pluggable ontology artefacts to support context-awareness and personalization.
+Pluggable ontology artefacts to support context-awareness and personalization, ontologies are used as the data model of unviersAAL, shaping the information shared through the middleware buses. For more information about the design choices and implementation details, please refer to the wikis of other repositories about [https://github.com/universAAL/middleware/wiki/Data-Representation Data Representation] and [https://github.com/universAAL/context/wiki/Design#Context_modelling Context Modeling]. For detailed information about ontologies in general and how to use them in universAAL, go tot the [https://github.com/universAAL/platform/wiki/RD-Understanding-Ontologies Reference Documentation].
 
 {| class="uaal_project_id_card" border="1" style="cellspacing=0; bordercolor=gray; align=left; valign=top;"
 ! align="left" bgcolor="#DDDDDD" colspan="2" | Links of Interest
@@ -24,6 +24,9 @@ Pluggable ontology artefacts to support context-awareness and personalization.
 | class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Maven Snapshot Repository
 | http://depot.universaal.org/maven-repo/snapshots/org/universAAL/ontology/
 |}
+
+== Guidelines ==
+If you plan to develop your own ontology you should follow the guidelines described here about coding ontology artifacts.
 
 == List of ontologies ==
 Further details on content and diagrams of each artifact are in the following dedicated pages.
