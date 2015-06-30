@@ -25,7 +25,7 @@ Pluggable ontology artefacts to support context-awareness and personalization, o
 | http://depot.universaal.org/maven-repo/snapshots/org/universAAL/ontology/
 |}
 
-== Guidelines ==
+== [[Guidelines]] ==
 If you plan to develop your own ontology you should follow the guidelines described here about coding ontology artifacts.
 
 == List of ontologies ==
