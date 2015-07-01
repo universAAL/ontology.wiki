@@ -16,7 +16,7 @@ Pluggable ontology artefacts to support context-awareness and personalization, o
 | http://depot.universaal.org/hudson/job/ontologies/
 |-
 | class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Javadoc
-| http://depot.universaal.org/hudson/job/context/site/ctxt.pom/apidocs/index.html
+| http://depot.universaal.org/hudson/job/ontologies/site/ont.pom/
 |-
 | class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Maven Release Repository
 | http://depot.universaal.org/maven-repo/releases/org/universAAL/ontology/
