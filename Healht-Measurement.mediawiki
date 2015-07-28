@@ -1,6 +1,7 @@
 The ontology defining specialized types of measurements related to health.
 
 == Observations ==
+Check the descriptions of each element to see their specific restrictions on their units and measurements.
 
 == Diagram ==
 [[https://raw.githubusercontent.com/wiki/universAAL/ontology/healthmeasure.png]]
