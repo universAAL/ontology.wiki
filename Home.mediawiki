@@ -70,7 +70,7 @@ Further details on content and diagrams of each artifact are in the following de
 
 '''[[Physical World|ont.phWorld]]''': Basic concepts of the physical world
 
-'''[[Profile|ont.profile]]''': All Profiles: Users, AAL Services, AAL Spaces...
+'''[[Profile|ont.profile]]''': All Profiles: Users, AAL Services, uSpaces...
 
 '''[[MainMenu subprofile|ont.profile.ui.mainmenu]]''': UI Main menu subprofile
 

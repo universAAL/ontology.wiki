@@ -1,13 +1,13 @@
-The profiling ontology covers the concepts needed originally by the User Model building block, but adds a twist to its final purpose. Not only it models users and their characteristics, but also any other basic concept which characteristics are of interest to the universAAL platform: The AAL Services and the AAL Space themselves. This way the ontology is dedicated to model profiles of entities that can be further described through these profiles and further sub-profiles.
+The profiling ontology covers the concepts needed originally by the User Model building block, but adds a twist to its final purpose. Not only it models users and their characteristics, but also any other basic concept which characteristics are of interest to the universAAL platform: The AAL Services and the uSpace themselves. This way the ontology is dedicated to model profiles of entities that can be further described through these profiles and further sub-profiles.
 
 == Observations ==
-User model depends greatly on the implemented platform and thus must be completely developed to match 100% the needs of universAAL. There have been 3 different kind of profiles identified, the user profile (defining the users of the system), the AAL Space profile (defining the appliances, capabilities and software in the environment) and the AAL Service profile (describing an AAL Service details). These profiles must be harmonised and be fully compatible, as they are a key feature to be used for the proper configuration and operation of the platform.
+User model depends greatly on the implemented platform and thus must be completely developed to match 100% the needs of universAAL. There have been 3 different kind of profiles identified, the user profile (defining the users of the system), the uSpace profile (defining the appliances, capabilities and software in the environment) and the AAL Service profile (describing an AAL Service details). These profiles must be harmonised and be fully compatible, as they are a key feature to be used for the proper configuration and operation of the platform.
 
 A hierarchy of profiles and sub-profiles was determined as well. However the appearance of the new implementation of the data representation required a revised design of this initial proposal. Finally it was simplified to represent the basic concepts that can have a profile, and the basic abstract representation of the associated profiles.
 
 These profiles and sub-profiles are mostly empty, with only basic characteristic or parameter to define the profilable entities that can have them. Extra parameters will have to be defined later and added via the extension capability of the new data representation. If some of these parameters come to be considered thoroughly used and stable, it can be decided to include them by default in the profiling ontology itself.
 
-Profile information can be handled in the system by using the [https://github.com/universAAL/context/wiki/Profiling-Server Profiling] and [https://github.com/universAAL/context/wiki/AAL-Space-Server AAL Space] Servers, which make extensive use of this ontology.
+Profile information can be handled in the system by using the [https://github.com/universAAL/context/wiki/Profiling-Server Profiling] and [https://github.com/universAAL/context/wiki/AAL-Space- uSpace] Servers, which make extensive use of this ontology.
 
 == Diagram ==
 After designing an initial proposal for profiling ontology in WP3, this was discussed with WP2 and repurposed to match the capabilities of the new Data Representation. Then it was discussed again from WP3. As a result, the ontology design resulted in the following diagram:
@@ -27,7 +27,7 @@ Take into account that in the implementation:
 ; ProfilableEntity
 : Any concept that can have a an associated profile. It is an abstract element and cannot have individuals. Services have a handle over this element, so it works as entry point.
 ; AALSpace
-: Ontological representation of the AAL Space where the system runs. It refers to its abstract/logical idea (a space were a user is served with AAL services) not its physical distribution (although it an be related). To be refined by AAL Space taskforce.
+: Ontological representation of the uSpace where the system runs. It refers to its abstract/logical idea (a space were a user is served with AAL services) not its physical distribution (although it an be related). To be refined by uSpace taskforce.
 ; AALService
 : Embodiment of a specific value addressing a need provided by one party (service provider entity) to another (service requester entity). As a result of consuming a service, the requester entity perceives value such as being relieved of a certain task. In the process of providing a service, several (hardware / software / human) resources might be involved; in particular, other subordinate services might be utilized, as well. To be refined by WP3.
 ; User
@@ -80,7 +80,7 @@ Take into account that in the implementation:
 : A Hardware or Software requirement for an AAL Application
 ----
 ; AALSpaceProfile
-: A collection of parameters that describe some characteristics related to a AALSpace.
+: A collection of parameters that describe some characteristics related to a uSpace.
 ; ConnectionDetails
 : Network connection details for an arbitrary host.
 ; OntologyEntry
