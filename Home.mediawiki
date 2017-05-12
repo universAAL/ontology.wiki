@@ -80,7 +80,7 @@ Further details on content and diagrams of each artifact are in the following de
 
 '''[[Recommendations|ont.recommendations]]''': Recommendations ontology for providing more input to UI Handlers in the rendering process
 
-'''[[Security|ont.security]]''': Authentication and authorization login security
+'''[[Security|ont.security]]''': Authentication and Authorization security
 
 '''[[Sysinfo|ont.sysinfo]]''': System information events
 
