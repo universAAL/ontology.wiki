@@ -1,6 +1,6 @@
 Cryptography is represented in an ontology, to enable certain services to use cryptographic techniques at highlevel of abstraction.
 
-![Cryptography ontology](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.cryptograpic.png)
+![Cryptography ontology](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.cryptographic.png)
 
 ## Key Exchange
 Definition for key exchange algorithms.
@@ -19,7 +19,7 @@ An encryption method where the sender and receiver use different keys. Instances
 
 # Services
 
-![Cryptography ontology](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.cryptograpic.services.png)
+![Cryptography ontology](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.cryptographic.services.png)
 
 ## Encryption Service
 Enables the encryption, and decyphering, of RDF resources; using various methods.
