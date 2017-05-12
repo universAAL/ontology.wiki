@@ -19,7 +19,7 @@ An encryption method where the sender and receiver use different keys. Instances
 
 # Services
 
-![Cryptography Services](https://raw.githubusercontent.com/wiki/universAAL/ontology/cryptoservices.png)
+![Cryptography Services](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.cryptographic.services.png)
 
 ## Encryption Service
 Enables the encryption, and decyphering, of RDF resources; using various methods.
