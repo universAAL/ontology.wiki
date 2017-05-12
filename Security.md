@@ -10,10 +10,10 @@ The main container for all security tokens for an individual; part of the subpro
 Representation of the credentials used to _Authenticate_ a user. Its hierarchy includes the definition of the different factor types for multi factor authentication, as well as some standard authentication methods such as **UserPassword**
 	
 ## Role
-Used for _Authorising_ the user to access certain [Assets](#Asset). The authorisation is role base authorisation, Roles can be defined in a hierarchical manner. Each role will have different [AccessRight](#AccessRight)s.
+Used for _Authorising_ the user to access certain [Assets](#asset). The authorisation is role base authorisation, Roles can be defined in a hierarchical manner. Each role will have different [AccessRight](#accessright)s.
 
 ## AccessRight
-Defines the [type of access](#AccessType) to a particular [Asset](#Asset) described as a [TypeExpression](https://github.com/universAAL/middleware/wiki/Data-Representation#Type_expression); this provides the posibility of setting a set of individuals (through an enumeration), or through restrictions, describe the set of rules which individuals must comply in order to apply the access right. 
+Defines the [type of access](#AccessType) to a particular [Asset](#asset) described as a [TypeExpression](https://github.com/universAAL/middleware/wiki/Data-Representation#Type_expression); this provides the posibility of setting a set of individuals (through an enumeration), or through restrictions, describe the set of rules which individuals must comply in order to apply the access right. 
 
 ## AccessType
 Defines if the access right is read only, add (creating new instances), change (modify instances), or remove (delete instance).
