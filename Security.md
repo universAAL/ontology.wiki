@@ -1,4 +1,4 @@
-The security ontology models all the security concepts needed in universAAL for Authentication, Authorisation, Session Management, and many more.
+The security ontology models all the security concepts needed in universAAL for Authentication, Authorisation, Session Management, Anonymization and many more.
 
 ![Security ontology](https://raw.githubusercontent.com/wiki/universAAL/ontology/ont.security.png)
 
@@ -24,3 +24,6 @@ is the concept of something that is protected by the authorisation mechanism.
 ## DelegationForm
 This form enables authoriser (a user) to securely delegate some of its own Roles, or some special Role to a delegate (another user) so that the delegate can access information protected by the authorisation mechanism.
 
+# Anonymization
+The anonymization system relies on the **Anonymizable** concept, any Resource may be subsceptible of bein anonymized by making **Anonymizable** a super class of it. The property that will be encrypted (anonymized for only authorised entities to read) will have to be declared as sub property of _anonymous_resource_ property. See the following example:
+![Anonymization Concept](https://raw.githubusercontent.com/wiki/universAAL/ontology/anonymization.png)
