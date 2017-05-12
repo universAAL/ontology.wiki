@@ -37,6 +37,8 @@ Further details on content and diagrams of each artifact are in the following de
 
 '''[[Audio and Video|ont.av]]''': Audio & Video
 
+'''[[Cryptography|ont.cryptographic]]''': Cryptographic methods, algorithms and high level services.
+
 '''[[Dependability|ont.dependability]]''': Dependability
 <!--
 <strike>[[Devices Extra|ont.device.extra]]</strike>: ''DEPRECATED'' Contains extra miscelaneous legacy devices for now
