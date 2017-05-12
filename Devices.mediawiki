@@ -30,7 +30,7 @@ If you miss some devices in this ontology, please suggest them at forum http://f
 : Ontological representation of an controller, which can act on a specific value and sense its changes: Switch, Water flow, Window open, Heater, Power dimmer (percentage), Blind (percentage), Curtain (percentage), Light (percentage).
 ----
 ; StatusValue
-: Ontological representation of the value measured or actuated by device with up to 3 possible status (state or event-based): ACTIVATED (when the value is like "true"), NOT-ACTIVATED (when the value is like "false") and NO-CONDITION (when no assertion can be made, like when a device fails or initializes). The follwing otehr device-specific values are added because their sensors may have more than these basic values, but when possible, an equivalence is shown to this StatusValue values. This equivalence will be represented with the use of owl:sameAs
+: Ontological representation of the value measured or actuated by device with up to 3 possible status (state or event-based): ACTIVATED (when the value is like "true"), NOT-ACTIVATED (when the value is like "false") and NO-CONDITION (when no assertion can be made, like when a device fails or initializes). The follwing other device-specific values are added because their sensors may have more than these basic values, but when possible, an equivalence is shown to this StatusValue values. This equivalence will be represented with the use of owl:sameAs
 ; TemperatureLevel
 : Ontological representation of the value measured by a TemperatureLevelSensor. Possible values: HIGH, LOW, CHANGE-TOO-FAST.
 ; ExitValue
