@@ -28,7 +28,7 @@ Pluggable ontology artefacts to support context-awareness and personalization, o
 |}
 
 == [[Guidelines]] ==
-If you plan to develop your own ontology you should follow the [[guidelines described here|Guidelines]] about coding ontology artifacts.
+If you plan to develop your own ontology you should follow the [[Guidelines|guidelines described here]] about coding ontology artifacts.
 
 == List of ontologies ==
 Further details on content and diagrams of each artifact are in the following dedicated pages.
