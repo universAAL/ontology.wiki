@@ -7,7 +7,7 @@ The purpose of the unified device ontology is that any app can reference any pos
 
 Currently there is no Service concept controlling these devices. For now, it is possible to use phWorld´s DeviceService because all devices in here ultimately extend the concept Device.
 
-If you miss some devices in this ontology, please suggest them at forum http://forge.universaal.org/gf/project/ontologies/forum/?_forum_action=ForumMessageBrowse&thread_id=95&action=ForumBrowse&forum_id=125
+If you miss some devices in this ontology, please suggest them at the 'issues' above.
 
 == Diagram ==
 [[https://raw.githubusercontent.com/wiki/universAAL/ontology/DeviceOnt.jpg]]
