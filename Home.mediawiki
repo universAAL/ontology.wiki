@@ -4,7 +4,7 @@ Pluggable ontology artefacts to support context-awareness and personalization, o
 ! align="left" colspan="2" | Links of Interest 
 |-
 | Pax Composite Bundle
-| -
+| scan-composite:mvn:org.universAAL.ontology/ont.composite/'''x.y'''.0/composite
 |-
 | Karaf Feature
 | -
