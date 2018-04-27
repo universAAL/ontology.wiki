@@ -46,10 +46,12 @@ If the above guidelines have been followed, the activator and factory are in the
 * Must have the packaging type ''bundle''
 * Should use maven-bundle-plugin with the following instructions:
 
+```xml
  <Bundle-Name>${project.name}</Bundle-Name>
  <Bundle-Description>${project.description}</Bundle-Description>
  <Bundle-SymbolicName>${project.artifactId}</Bundle-SymbolicName>
  <Export-Package>org.universAAL.ontology.<ontologyname></Export-Package>
  <Private-Package>org.universAAL.ontology;-split-package:=first</Private-Package>
+```
 
 Where package names in Export-Package and Private-Package should be changed as appropriate. The example shown would be for an official universAAL ontolgy.
