@@ -1,29 +1,27 @@
 Pluggable ontology artefacts to support context-awareness and personalization, ontologies are used as the data model of unviersAAL, shaping the information shared through the middleware buses. For more information about the design choices and implementation details, please refer to the wikis of other repositories about [https://github.com/universAAL/middleware/wiki/Data-Representation Data Representation] and [https://github.com/universAAL/context/wiki/Design#Context_modelling Context Modeling]. For detailed information about ontologies in general and how to use them in universAAL, go tot the [https://github.com/universAAL/platform/wiki/Ontologies-%28Quick%29 Reference Documentation].
 
 {| 
-! align="left" colspan="2" | Links of Interest
+! align="left" colspan="2" | Links of Interest 
 |-
-<!--
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | GForge Project
-| http://forge.universaal.org/gf/project/ontologies/
+| Pax Composite Bundle
+| -
 |-
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Issue Tracker
-| http://forge.universaal.org/gf/project/ontologies/tracker/
+| Karaf Feature
+| -
 |-
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Forums
-| http://forge.universaal.org/gf/project/ontologies/forum/
+| Javadoc
+| https://universaal.github.io/ontology/ont.pom/apidocs/index.html
 |-
--->
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Continuous Integration
-| http://depot.universaal.org/hudson/job/ontologies/
+| Maven Site
+| https://universaal.github.io/ontology/ont.pom/index.html
 |-
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Javadoc
-| http://depot.universaal.org/hudson/job/ontologies/site/ont.pom/
+| Repository Status
+| https://github.com/universAAL/platform/wiki/Repository-Status
 |-
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Maven Release Repository
+| Maven Release Repository
 | http://depot.universaal.org/maven-repo/releases/org/universAAL/ontology/
 |-
-| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Maven Snapshot Repository
+| Maven Snapshot Repository
 | http://depot.universaal.org/maven-repo/snapshots/org/universAAL/ontology/
 |}
 
