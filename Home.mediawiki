@@ -7,7 +7,7 @@ Pluggable ontology artefacts to support context-awareness and personalization, o
 | scan-composite:mvn:org.universAAL.ontology/ont.composite/'''x.y'''.0/composite
 |-
 | Karaf Feature
-| -
+| uAAL-Ont.'''XXX''', where ''XXX'' is the name of the individual ontology
 |-
 | Javadoc
 | https://universaal.github.io/ontology/ont.pom/apidocs/index.html
